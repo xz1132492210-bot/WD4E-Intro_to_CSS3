@@ -21,3 +21,11 @@ main {
 footer {
     background-color: #DCE4EC;
 }
+li {
+    display: inline-block;
+    width: 30%;
+}
+
+p {
+    line-height: 1.6;
+}
